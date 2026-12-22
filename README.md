@@ -1,5 +1,7 @@
 Bishek here 👋
 
+![Profile views](https://komarev.com/ghpvc/?username=bishek10)
+
 Computer Science major at Jacksonville State University, focused on data science and building out a portfolio of ML/DS projects.
 
 - 🎓 Junior at JSU — Computer Science, graduating December 2027
