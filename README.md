@@ -13,7 +13,7 @@ Computer Science major at Jacksonville State University, focused on data science
 
 ## Tech I work with
 
-`Python` `Java` `MySQL` `pandas` `NumPy` `Matplotlib` `scikit-learn` `React` `TypeScript` `Supabase`
+`Python` `Java` `MySQL` `pandas` `NumPy` `Matplotlib` `scikit-learn` `React` `TypeScript` `Supabase` `Claude Code`
 
 ## Projects
 
