@@ -18,7 +18,7 @@ Computer Science major at Jacksonville State University, focused on data science
 ## Projects
 
 - **[Time & Attendance System](https://github.com/bishek10/time-attendance-system)**: Java/MySQL app built with a seven-person team. I built the Shift model and PunchDAO, and was Scrum Master for the final sprint.
-- **[Sherpa](https://github.com/bishek10/sherpa)**: emails me new Summer 2027 CS internships every day (Python, GitHub Actions)
+- **[Sherpa](https://github.com/bishek10/sherpa-internships)**: emails me new Summer 2027 CS internships every day (Python, GitHub Actions)
 - **[World Cup xG analysis](https://github.com/bishek10/worldcup-xg-analysis)**: which 2022 teams beat their expected goals (Python, pandas, scikit-learn)
 - **[Fiber optic latency simulator](https://github.com/bishek10/fiber_latency_simulator)**: compares signal speed in glass and hollow-core fiber (Python, Streamlit)
 
